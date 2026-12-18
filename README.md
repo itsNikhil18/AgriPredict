@@ -6,7 +6,7 @@ AgriPredict uses Machine Learning to analyse agricultural parameters and recomme
 
 ## 🚀 Live Demo
 
-Coming Soon!
+🚀 **Live Demo:** [Try AgriPredict](https://agripredict-yg2v.onrender.com)
 
 ## 📌 Project Overview
 
